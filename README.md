@@ -37,7 +37,7 @@ targets.
 
 ## Authors
 
-Matthew T. Hunter, Ph.D. & Claude Code (AI Collaborator)
+Matthew T. Hunter, Ph.D. and Claude Code et al. (AI Assistance)
 
 <!-- Define your link aliases anywhere at the bottom of the file -->
 [jbx]: https://just-buildit.github.io/just-bashit/just-runit/
